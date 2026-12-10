@@ -23,7 +23,7 @@ jobs:
       - name: Generate LeetCode Snake SVG
         env:
           LEETCODE_USER: Kushagra892
-        run: python scripts/leetcode_snake.py
+        run: python scripts/scripts/leetcode_snake.py
 
       - name: Push LeetCode Snake SVG to output branch
         uses: crazy-max/ghaction-github-pages@v4
